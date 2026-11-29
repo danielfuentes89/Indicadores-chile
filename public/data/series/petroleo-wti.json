@@ -2,7 +2,7 @@
  "id": "petroleo-wti",
  "source": "bcch",
  "code": "F019.PPB.PRE.41B.D",
- "fetchedAt": "2026-11-29T03:58:54.037Z",
+ "fetchedAt": "2026-11-29T19:14:17.224Z",
  "observations": [
   ["2000-01-04",25.56],
   ["2000-01-05",24.65],
