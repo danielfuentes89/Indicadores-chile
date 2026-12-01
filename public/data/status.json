@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T00:05:14.404Z",
- "today": "2026-11-30",
+ "generatedAt": "2026-12-01T12:19:51.636Z",
+ "today": "2026-12-01",
  "results": [
   {
    "id": "dolar-observado",
@@ -71,16 +71,16 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-09-01",
-   "count": 309
+   "lastDate": "2026-10-01",
+   "count": 310
   },
   {
    "id": "imacec-no-minero",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-09-01",
-   "count": 309
+   "lastDate": "2026-10-01",
+   "count": 310
   },
   {
    "id": "pib",
@@ -111,8 +111,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-11-24",
-   "count": 2016
+   "lastDate": "2026-12-01",
+   "count": 2021
   },
   {
    "id": "petroleo-wti",
