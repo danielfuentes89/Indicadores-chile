@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-01T12:19:51.636Z",
- "today": "2026-12-01",
+ "generatedAt": "2026-12-02T09:02:26.698Z",
+ "today": "2026-12-02",
  "results": [
   {
    "id": "dolar-observado",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 6708
+   "lastDate": "2026-12-02",
+   "count": 6709
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 6708
+   "lastDate": "2026-12-02",
+   "count": 6709
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 6708
+   "lastDate": "2026-12-02",
+   "count": 6709
   },
   {
    "id": "ipc-anual",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 3522
+   "lastDate": "2026-12-02",
+   "count": 3523
   },
   {
    "id": "litio",
