@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-04T19:43:23.557Z",
- "today": "2026-12-04",
+ "generatedAt": "2026-12-05T04:45:49.872Z",
+ "today": "2026-12-05",
  "results": [
   {
    "id": "dolar-observado",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-04",
-   "count": 6711
+   "lastDate": "2026-12-07",
+   "count": 6712
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-04",
-   "count": 6711
+   "lastDate": "2026-12-07",
+   "count": 6712
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-04",
-   "count": 6711
+   "lastDate": "2026-12-07",
+   "count": 6712
   },
   {
    "id": "ipc-anual",
@@ -172,14 +172,9 @@
   },
   {
    "id": "gini",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "HTTP 400 en https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.GINI?format=json&per_page=2000&date=1987%3A2027: <?xml version=\"1.0\" encoding=\"utf-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/x"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2024-01-01",
    "count": 17
   },
