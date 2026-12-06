@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T19:15:09.754Z",
+ "generatedAt": "2026-12-06T04:20:16.363Z",
  "areas": [
   {
    "id": "economia",
@@ -142,7 +142,7 @@
    "featured": true,
    "source": "bcch",
    "code": "F073.TCO.PRE.Z.D",
-   "updatedAt": "2026-12-05T19:14:59.633Z",
+   "updatedAt": "2026-12-06T04:20:03.360Z",
    "last": [
     "2026-12-04",
     1026.1
@@ -266,7 +266,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F072.CLP.EUR.N.O.D",
-   "updatedAt": "2026-12-05T19:14:59.955Z",
+   "updatedAt": "2026-12-06T04:20:04.023Z",
    "last": [
     "2026-12-04",
     1109.66
@@ -394,17 +394,16 @@
    "featured": true,
    "source": "bcch",
    "code": "F073.UFF.PRE.Z.D",
-   "updatedAt": "2026-12-05T19:15:00.226Z",
+   "updatedAt": "2026-12-06T04:20:04.492Z",
    "last": [
+    "2026-12-06",
+    41481.24
+   ],
+   "previous": [
     "2026-12-05",
     41474.35
    ],
-   "previous": [
-    "2026-12-04",
-    41467.45
-   ],
    "spark": [
-    40883,
     40884.32,
     40885.63,
     40893.78,
@@ -493,7 +492,8 @@
     41453.67,
     41460.56,
     41467.45,
-    41474.35
+    41474.35,
+    41481.24
    ],
    "hasCompare": false,
    "stale": false
@@ -518,7 +518,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F073.UTR.PRE.Z.M",
-   "updatedAt": "2026-12-05T19:15:00.850Z",
+   "updatedAt": "2026-12-06T04:20:04.996Z",
    "last": [
     "2026-12-01",
     72802
@@ -592,7 +592,7 @@
    "featured": true,
    "source": "bcch",
    "code": "F022.TPM.TIN.D001.NO.Z.D",
-   "updatedAt": "2026-12-05T19:15:01.168Z",
+   "updatedAt": "2026-12-06T04:20:05.526Z",
    "last": [
     "2026-12-04",
     4.5
@@ -720,7 +720,7 @@
    "featured": true,
    "source": "bcch",
    "code": "G073.IPC.V12.2023.M",
-   "updatedAt": "2026-12-05T19:15:01.576Z",
+   "updatedAt": "2026-12-06T04:20:06.020Z",
    "last": [
     "2026-10-01",
     4.52297514281983
@@ -790,7 +790,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F074.IPC.VAR.Z.Z.C.M",
-   "updatedAt": "2026-12-05T19:15:02.584Z",
+   "updatedAt": "2026-12-06T04:20:06.340Z",
    "last": [
     "2026-10-01",
     0.5
@@ -860,7 +860,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F089.IPC.V12.14.M",
-   "updatedAt": "2026-12-05T19:15:02.896Z",
+   "updatedAt": "2026-12-06T04:20:06.764Z",
    "last": [
     "2026-11-01",
     3.5
@@ -935,7 +935,7 @@
    "source": "bcch",
    "code": "F032.IMC.IND.Z.Z.EP18.Z.Z.0.M",
    "derive": "yoy",
-   "updatedAt": "2026-12-05T19:15:03.413Z",
+   "updatedAt": "2026-12-06T04:20:07.212Z",
    "last": [
     "2026-10-01",
     -1.74238
@@ -1006,7 +1006,7 @@
    "source": "bcch",
    "code": "F032.IMC.IND.Z.Z.EP18.N03.Z.0.M",
    "derive": "yoy",
-   "updatedAt": "2026-12-05T19:15:03.951Z",
+   "updatedAt": "2026-12-06T04:20:07.842Z",
    "last": [
     "2026-10-01",
     -0.978025
@@ -1077,7 +1077,7 @@
    "source": "bcch",
    "code": "F032.PIB.FLU.R.CLP.EP18.Z.Z.0.T",
    "derive": "yoy",
-   "updatedAt": "2026-12-05T19:15:04.261Z",
+   "updatedAt": "2026-12-06T04:20:08.285Z",
    "last": [
     "2026-07-01",
     -1.092199
@@ -1135,7 +1135,7 @@
    "featured": true,
    "source": "bcch",
    "code": "F049.DES.TAS.INE9.10.M",
-   "updatedAt": "2026-12-05T19:15:04.540Z",
+   "updatedAt": "2026-12-06T04:20:08.675Z",
    "last": [
     "2026-10-01",
     9.97653277521332
@@ -1209,7 +1209,7 @@
    "featured": true,
    "source": "bcch",
    "code": "F019.PPB.PRE.100.D",
-   "updatedAt": "2026-12-05T19:15:04.886Z",
+   "updatedAt": "2026-12-06T04:20:09.363Z",
    "last": [
     "2026-12-04",
     5.5905
@@ -1333,7 +1333,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F019.PPB.PRE.37.D",
-   "updatedAt": "2026-12-05T19:15:05.200Z",
+   "updatedAt": "2026-12-06T04:20:09.832Z",
    "last": [
     "2026-12-01",
     14.95
@@ -1457,7 +1457,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F019.PPB.PRE.41B.D",
-   "updatedAt": "2026-12-05T19:15:05.531Z",
+   "updatedAt": "2026-12-06T04:20:10.262Z",
    "last": [
     "2026-12-01",
     86.72
@@ -1581,7 +1581,7 @@
    "featured": false,
    "source": "bcch",
    "code": "F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M",
-   "updatedAt": "2026-12-05T19:15:05.775Z",
+   "updatedAt": "2026-12-06T04:20:10.713Z",
    "last": [
     "2026-10-01",
     2552.4273458
@@ -1671,7 +1671,7 @@
    ],
    "source": "worldbank",
    "code": "NY.GDP.PCAP.PP.CD",
-   "updatedAt": "2026-12-05T19:15:05.913Z",
+   "updatedAt": "2026-12-06T04:20:11.105Z",
    "last": [
     "2025-01-01",
     37774.0879069903
@@ -1752,7 +1752,7 @@
    ],
    "source": "imf",
    "code": "NGDP_RPCH",
-   "updatedAt": "2026-12-05T19:15:06.384Z",
+   "updatedAt": "2026-12-06T04:20:11.870Z",
    "last": [
     "2026-01-01",
     0.6
@@ -1830,7 +1830,7 @@
    ],
    "source": "imf",
    "code": "PCPIPCH",
-   "updatedAt": "2026-12-05T19:15:06.757Z",
+   "updatedAt": "2026-12-06T04:20:12.455Z",
    "last": [
     "2026-01-01",
     3.7
@@ -1894,7 +1894,7 @@
    ],
    "source": "imf",
    "code": "LUR",
-   "updatedAt": "2026-12-05T19:15:07.097Z",
+   "updatedAt": "2026-12-06T04:20:12.888Z",
    "last": [
     "2026-01-01",
     9.5
@@ -1976,7 +1976,7 @@
    ],
    "source": "imf",
    "code": "GGXWDG_NGDP",
-   "updatedAt": "2026-12-05T19:15:07.463Z",
+   "updatedAt": "2026-12-06T04:20:13.371Z",
    "last": [
     "2026-01-01",
     42.8
@@ -2031,7 +2031,7 @@
    "featured": false,
    "source": "worldbank",
    "code": "SI.POV.GINI",
-   "updatedAt": "2026-12-05T19:15:07.499Z",
+   "updatedAt": "2026-12-06T04:20:13.692Z",
    "last": [
     "2024-01-01",
     43
@@ -2098,7 +2098,7 @@
    ],
    "source": "worldbank",
    "code": "SP.DYN.LE00.IN",
-   "updatedAt": "2026-12-05T19:15:07.748Z",
+   "updatedAt": "2026-12-06T04:20:13.981Z",
    "last": [
     "2024-01-01",
     81.359
@@ -2156,7 +2156,7 @@
    "featured": true,
    "source": "worldbank",
    "code": "GOV_WGI_CC.EST",
-   "updatedAt": "2026-12-05T19:15:08.001Z",
+   "updatedAt": "2026-12-06T04:20:14.217Z",
    "last": [
     "2025-01-01",
     1.0992872
@@ -2210,7 +2210,7 @@
    "featured": false,
    "source": "worldbank",
    "code": "GOV_WGI_RL.EST",
-   "updatedAt": "2026-12-05T19:15:08.248Z",
+   "updatedAt": "2026-12-06T04:20:14.481Z",
    "last": [
     "2025-01-01",
     0.680463
@@ -2264,7 +2264,7 @@
    "featured": false,
    "source": "worldbank",
    "code": "GOV_WGI_GE.EST",
-   "updatedAt": "2026-12-05T19:15:08.501Z",
+   "updatedAt": "2026-12-06T04:20:14.753Z",
    "last": [
     "2025-01-01",
     1.0424726
@@ -2318,7 +2318,7 @@
    "featured": false,
    "source": "worldbank",
    "code": "GOV_WGI_VA.EST",
-   "updatedAt": "2026-12-05T19:15:08.748Z",
+   "updatedAt": "2026-12-06T04:20:15.022Z",
    "last": [
     "2025-01-01",
     1.0353151
@@ -2388,7 +2388,7 @@
    ],
    "source": "worldbank",
    "code": "GB.XPD.RSDV.GD.ZS",
-   "updatedAt": "2026-12-05T19:15:09.002Z",
+   "updatedAt": "2026-12-06T04:20:15.444Z",
    "last": [
     "2022-01-01",
     0.39205
@@ -2454,7 +2454,7 @@
    ],
    "source": "worldbank",
    "code": "SE.XPD.TOTL.GD.ZS",
-   "updatedAt": "2026-12-05T19:15:09.246Z",
+   "updatedAt": "2026-12-06T04:20:15.794Z",
    "last": [
     "2022-01-01",
     4.91201019287109
@@ -2524,7 +2524,7 @@
    ],
    "source": "worldbank",
    "code": "SH.XPD.CHEX.GD.ZS",
-   "updatedAt": "2026-12-05T19:15:09.498Z",
+   "updatedAt": "2026-12-06T04:20:16.068Z",
    "last": [
     "2024-01-01",
     10.53092575
@@ -2594,7 +2594,7 @@
    ],
    "source": "worldbank",
    "code": "EN.GHG.CO2.PC.CE.AR5",
-   "updatedAt": "2026-12-05T19:15:09.749Z",
+   "updatedAt": "2026-12-06T04:20:16.358Z",
    "last": [
     "2024-01-01",
     3.93744000373189
