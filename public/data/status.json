@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T04:42:12.417Z",
+ "generatedAt": "2026-12-08T00:32:20.049Z",
  "today": "2026-12-07",
  "results": [
   {
@@ -7,16 +7,16 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-07",
-   "count": 6712
+   "lastDate": "2026-12-09",
+   "count": 6713
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-07",
-   "count": 6712
+   "lastDate": "2026-12-09",
+   "count": 6713
   },
   {
    "id": "uf",
@@ -39,24 +39,24 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-07",
-   "count": 6712
+   "lastDate": "2026-12-09",
+   "count": 6713
   },
   {
    "id": "ipc-anual",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-10-01",
-   "count": 322
+   "lastDate": "2026-11-01",
+   "count": 323
   },
   {
    "id": "ipc-mensual",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-10-01",
-   "count": 322
+   "lastDate": "2026-11-01",
+   "count": 323
   },
   {
    "id": "expectativa-inflacion",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-07",
-   "count": 3526
+   "lastDate": "2026-12-09",
+   "count": 3527
   },
   {
    "id": "litio",
@@ -127,8 +127,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-10-01",
-   "count": 286
+   "lastDate": "2026-11-01",
+   "count": 287
   },
   {
    "id": "pib-per-capita-ppa",
