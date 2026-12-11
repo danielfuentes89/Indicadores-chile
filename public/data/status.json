@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-10T11:41:32.548Z",
- "today": "2026-12-10",
+ "generatedAt": "2026-12-11T04:24:48.828Z",
+ "today": "2026-12-11",
  "results": [
   {
    "id": "dolar-observado",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-10",
-   "count": 6714
+   "lastDate": "2026-12-11",
+   "count": 6715
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-10",
-   "count": 6714
+   "lastDate": "2026-12-11",
+   "count": 6715
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-10",
-   "count": 6714
+   "lastDate": "2026-12-11",
+   "count": 6715
   },
   {
    "id": "ipc-anual",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-10",
-   "count": 3528
+   "lastDate": "2026-12-11",
+   "count": 3529
   },
   {
    "id": "litio",
@@ -119,8 +119,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 6585
+   "lastDate": "2026-12-07",
+   "count": 6589
   },
   {
    "id": "balanza-comercial",
@@ -220,14 +220,9 @@
   },
   {
    "id": "gasto-id",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "HTTP 400 en https://api.worldbank.org/v2/country/CHL;OED;LCN/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=2000&date=1996%3A2027: <?xml version=\"1.0\" encoding=\"utf-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/x"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2022-01-01",
    "count": 16
   },

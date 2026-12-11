@@ -2,7 +2,7 @@
  "id": "inflacion-fmi",
  "source": "imf",
  "code": "PCPIPCH",
- "fetchedAt": "2026-12-10T11:36:46.083Z",
+ "fetchedAt": "2026-12-11T04:24:45.152Z",
  "projectionFrom": "2027",
  "compare": {
   "WEOWORLD": [
