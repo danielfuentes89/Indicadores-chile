@@ -3,7 +3,7 @@
  "source": "bcch",
  "code": "F032.IMC.IND.Z.Z.EP18.Z.Z.0.M",
  "derive": "yoy",
- "fetchedAt": "2026-12-12T12:30:23.773Z",
+ "fetchedAt": "2026-12-13T02:55:05.107Z",
  "observations": [
   ["2001-01-01",2.242561],
   ["2001-02-01",3.370276],
