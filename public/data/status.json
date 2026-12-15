@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:40:15.761Z",
+ "generatedAt": "2026-12-15T17:05:49.754Z",
  "today": "2026-12-15",
  "results": [
   {
@@ -111,8 +111,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-09",
-   "count": 2026
+   "lastDate": "2026-12-15",
+   "count": 2030
   },
   {
    "id": "petroleo-wti",
