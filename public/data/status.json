@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:34:18.030Z",
+ "generatedAt": "2026-12-17T17:21:07.273Z",
  "today": "2026-12-17",
  "results": [
   {
@@ -31,8 +31,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-01",
-   "count": 324
+   "lastDate": "2027-01-01",
+   "count": 325
   },
   {
    "id": "tpm",
@@ -124,17 +124,27 @@
   },
   {
    "id": "balanza-comercial",
-   "ok": true,
+   "ok": false,
    "source": "bcch",
-   "attempts": [],
+   "attempts": [
+    {
+     "source": "bcch",
+     "error": "BDE -50: An internal error has occurred, information is not available. (serie F068.B1.VAR.T0.0.S.N.Z.Z.Z.Z.6.0.M)"
+    }
+   ],
    "lastDate": "2026-11-01",
    "count": 287
   },
   {
    "id": "pib-per-capita-ppa",
-   "ok": true,
+   "ok": false,
    "source": "worldbank",
-   "attempts": [],
+   "attempts": [
+    {
+     "source": "worldbank",
+     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL;OED;LCN/indicator/NY.GDP.PCAP.PP.CD?format=json&per_page=2000&date=1990%3A2027"
+    }
+   ],
    "lastDate": "2025-01-01",
    "count": 36
   },
@@ -172,9 +182,14 @@
   },
   {
    "id": "gini",
-   "ok": true,
+   "ok": false,
    "source": "worldbank",
-   "attempts": [],
+   "attempts": [
+    {
+     "source": "worldbank",
+     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.GINI?format=json&per_page=2000&date=1987%3A2027"
+    }
+   ],
    "lastDate": "2024-01-01",
    "count": 17
   },
