@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-16T20:18:17.110Z",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T03:34:18.030Z",
+ "today": "2026-12-17",
  "results": [
   {
    "id": "dolar-observado",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-16",
-   "count": 6718
+   "lastDate": "2026-12-17",
+   "count": 6719
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-16",
-   "count": 6718
+   "lastDate": "2026-12-17",
+   "count": 6719
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-16",
-   "count": 6718
+   "lastDate": "2026-12-17",
+   "count": 6719
   },
   {
    "id": "ipc-anual",
@@ -119,8 +119,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-07",
-   "count": 6589
+   "lastDate": "2026-12-15",
+   "count": 6594
   },
   {
    "id": "balanza-comercial",
@@ -204,14 +204,9 @@
   },
   {
    "id": "efectividad-gobierno",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "HTTP 502 en https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_GE.EST?format=json&per_page=2000&date=1996%3A2027&source=3"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2025-01-01",
    "count": 27
   },
@@ -241,14 +236,9 @@
   },
   {
    "id": "gasto-salud",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "HTTP 502 en https://api.worldbank.org/v2/country/CHL;OED;LCN/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=2000&date=2000%3A2027"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2024-01-01",
    "count": 25
   },

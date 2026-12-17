@@ -2,7 +2,7 @@
  "id": "ipc-mensual",
  "source": "bcch",
  "code": "F074.IPC.VAR.Z.Z.C.M",
- "fetchedAt": "2026-12-16T20:17:53.163Z",
+ "fetchedAt": "2026-12-17T03:34:11.232Z",
  "observations": [
   ["2000-01-01",0.2],
   ["2000-02-01",0.6],
