@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T17:21:07.273Z",
+ "generatedAt": "2026-12-18T03:01:04.718Z",
  "today": "2026-12-17",
  "results": [
   {
@@ -7,16 +7,16 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-17",
-   "count": 6719
+   "lastDate": "2026-12-18",
+   "count": 6720
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-17",
-   "count": 6719
+   "lastDate": "2026-12-18",
+   "count": 6720
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-17",
-   "count": 6719
+   "lastDate": "2026-12-18",
+   "count": 6720
   },
   {
    "id": "ipc-anual",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-17",
-   "count": 3533
+   "lastDate": "2026-12-18",
+   "count": 3534
   },
   {
    "id": "litio",
@@ -137,14 +137,9 @@
   },
   {
    "id": "pib-per-capita-ppa",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL;OED;LCN/indicator/NY.GDP.PCAP.PP.CD?format=json&per_page=2000&date=1990%3A2027"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2025-01-01",
    "count": 36
   },
@@ -182,14 +177,9 @@
   },
   {
    "id": "gini",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL/indicator/SI.POV.GINI?format=json&per_page=2000&date=1987%3A2027"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2024-01-01",
    "count": 17
   },
@@ -203,9 +193,14 @@
   },
   {
    "id": "control-corrupcion",
-   "ok": true,
+   "ok": false,
    "source": "worldbank",
-   "attempts": [],
+   "attempts": [
+    {
+     "source": "worldbank",
+     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL/indicator/GOV_WGI_CC.EST?format=json&per_page=2000&date=1996%3A2027&source=3"
+    }
+   ],
    "lastDate": "2025-01-01",
    "count": 27
   },
@@ -246,8 +241,8 @@
    "ok": true,
    "source": "worldbank",
    "attempts": [],
-   "lastDate": "2022-01-01",
-   "count": 29
+   "lastDate": "2023-01-01",
+   "count": 30
   },
   {
    "id": "gasto-salud",
