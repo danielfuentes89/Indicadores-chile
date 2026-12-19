@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:46:35.066Z",
+ "generatedAt": "2026-12-19T02:44:11.644Z",
  "today": "2026-12-18",
  "results": [
   {
@@ -7,16 +7,16 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-18",
-   "count": 6720
+   "lastDate": "2026-12-21",
+   "count": 6721
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-18",
-   "count": 6720
+   "lastDate": "2026-12-21",
+   "count": 6721
   },
   {
    "id": "uf",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-18",
-   "count": 6720
+   "lastDate": "2026-12-21",
+   "count": 6721
   },
   {
    "id": "ipc-anual",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-18",
-   "count": 3534
+   "lastDate": "2026-12-21",
+   "count": 3535
   },
   {
    "id": "litio",
