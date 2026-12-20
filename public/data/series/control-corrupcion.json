@@ -2,7 +2,7 @@
  "id": "control-corrupcion",
  "source": "worldbank",
  "code": "GOV_WGI_CC.EST",
- "fetchedAt": "2026-12-20T02:26:17.949Z",
+ "fetchedAt": "2026-12-20T16:09:28.241Z",
  "observations": [
   ["1996-01-01",1.58943],
   ["1998-01-01",1.3735381],
