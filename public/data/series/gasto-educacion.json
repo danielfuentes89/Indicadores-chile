@@ -2,7 +2,7 @@
  "id": "gasto-educacion",
  "source": "worldbank",
  "code": "SE.XPD.TOTL.GD.ZS",
- "fetchedAt": "2026-12-19T15:54:35.236Z",
+ "fetchedAt": "2026-12-20T02:26:18.978Z",
  "compare": {
   "OED": [
    ["1990-01-01",4.57794499397278],
