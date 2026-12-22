@@ -2,7 +2,7 @@
  "id": "euro",
  "source": "bcch",
  "code": "F072.CLP.EUR.N.O.D",
- "fetchedAt": "2026-12-22T04:21:35.101Z",
+ "fetchedAt": "2026-12-22T17:58:22.395Z",
  "observations": [
   ["2000-01-03",532.89],
   ["2000-01-04",538.15],

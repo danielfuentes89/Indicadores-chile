@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T04:26:22.408Z",
+ "generatedAt": "2026-12-22T17:58:30.959Z",
  "today": "2026-12-22",
  "results": [
   {
@@ -111,8 +111,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-15",
-   "count": 2030
+   "lastDate": "2026-12-22",
+   "count": 2035
   },
   {
    "id": "petroleo-wti",
@@ -137,14 +137,9 @@
   },
   {
    "id": "pib-per-capita-ppa",
-   "ok": false,
+   "ok": true,
    "source": "worldbank",
-   "attempts": [
-    {
-     "source": "worldbank",
-     "error": "Tiempo de espera agotado en https://api.worldbank.org/v2/country/CHL;OED;LCN/indicator/NY.GDP.PCAP.PP.CD?format=json&per_page=2000&date=1990%3A2027"
-    }
-   ],
+   "attempts": [],
    "lastDate": "2025-01-01",
    "count": 36
   },
