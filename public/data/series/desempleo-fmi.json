@@ -2,7 +2,7 @@
  "id": "desempleo-fmi",
  "source": "imf",
  "code": "LUR",
- "fetchedAt": "2026-12-23T17:54:18.402Z",
+ "fetchedAt": "2026-12-24T03:44:30.105Z",
  "projectionFrom": "2027",
  "compare": {
   "ADVEC": [

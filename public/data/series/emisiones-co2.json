@@ -2,7 +2,7 @@
  "id": "emisiones-co2",
  "source": "worldbank",
  "code": "EN.GHG.CO2.PC.CE.AR5",
- "fetchedAt": "2026-12-23T17:54:36.891Z",
+ "fetchedAt": "2026-12-24T03:48:17.395Z",
  "compare": {
   "OED": [
    ["1990-01-01",10.7353310508427],
