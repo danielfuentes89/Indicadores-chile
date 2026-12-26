@@ -2,7 +2,7 @@
  "id": "dolar-observado",
  "source": "bcch",
  "code": "F073.TCO.PRE.Z.D",
- "fetchedAt": "2026-12-26T03:25:49.045Z",
+ "fetchedAt": "2026-12-26T16:51:28.058Z",
  "observations": [
   ["2000-01-03",530.07],
   ["2000-01-04",527.28],
