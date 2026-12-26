@@ -2,7 +2,7 @@
  "id": "tpm",
  "source": "bcch",
  "code": "F022.TPM.TIN.D001.NO.Z.D",
- "fetchedAt": "2026-12-25T17:45:22.555Z",
+ "fetchedAt": "2026-12-26T03:25:51.095Z",
  "observations": [
   ["2000-01-03",5],
   ["2000-01-04",5],
