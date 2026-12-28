@@ -3,7 +3,7 @@
  "source": "bcch",
  "code": "F032.PIB.FLU.R.CLP.EP18.Z.Z.0.T",
  "derive": "yoy",
- "fetchedAt": "2026-12-27T17:23:16.309Z",
+ "fetchedAt": "2026-12-28T03:25:17.274Z",
  "observations": [
   ["1997-01-01",5.60843],
   ["1997-04-01",6.80967],
