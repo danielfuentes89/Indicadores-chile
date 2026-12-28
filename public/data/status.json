@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T03:25:22.737Z",
+ "generatedAt": "2026-12-28T21:30:22.761Z",
  "today": "2026-12-28",
  "results": [
   {
@@ -7,16 +7,16 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-28",
-   "count": 6725
+   "lastDate": "2026-12-29",
+   "count": 6726
   },
   {
    "id": "euro",
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-28",
-   "count": 6725
+   "lastDate": "2026-12-29",
+   "count": 6726
   },
   {
    "id": "uf",
@@ -103,8 +103,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-28",
-   "count": 3539
+   "lastDate": "2026-12-29",
+   "count": 3540
   },
   {
    "id": "litio",
