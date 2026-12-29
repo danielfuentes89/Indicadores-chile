@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T21:30:22.761Z",
- "today": "2026-12-28",
+ "generatedAt": "2026-12-29T04:59:38.160Z",
+ "today": "2026-12-29",
  "results": [
   {
    "id": "dolar-observado",
@@ -39,8 +39,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-12-28",
-   "count": 6725
+   "lastDate": "2026-12-29",
+   "count": 6726
   },
   {
    "id": "ipc-anual",

@@ -2,7 +2,7 @@
  "id": "pib-per-capita-ppa",
  "source": "worldbank",
  "code": "NY.GDP.PCAP.PP.CD",
- "fetchedAt": "2026-12-28T21:30:18.301Z",
+ "fetchedAt": "2026-12-29T04:59:33.994Z",
  "compare": {
   "OED": [
    ["1990-01-01",16704.4198751147],
