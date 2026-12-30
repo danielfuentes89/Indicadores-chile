@@ -2,7 +2,7 @@
  "id": "gasto-salud",
  "source": "worldbank",
  "code": "SH.XPD.CHEX.GD.ZS",
- "fetchedAt": "2026-12-29T18:49:59.677Z",
+ "fetchedAt": "2026-12-30T03:47:17.246Z",
  "compare": {
   "OED": [
    ["2000-01-01",9.31275081525785],

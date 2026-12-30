@@ -2,7 +2,7 @@
  "id": "gasto-id",
  "source": "worldbank",
  "code": "GB.XPD.RSDV.GD.ZS",
- "fetchedAt": "2026-12-29T18:49:59.192Z",
+ "fetchedAt": "2026-12-30T03:47:16.709Z",
  "compare": {
   "OED": [
    ["1996-01-01",2.09297879098635],
