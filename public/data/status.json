@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:47:17.459Z",
+ "generatedAt": "2026-12-30T18:28:04.702Z",
  "today": "2026-12-30",
  "results": [
   {
@@ -95,8 +95,8 @@
    "ok": true,
    "source": "bcch",
    "attempts": [],
-   "lastDate": "2026-10-01",
-   "count": 200
+   "lastDate": "2026-11-01",
+   "count": 201
   },
   {
    "id": "cobre",

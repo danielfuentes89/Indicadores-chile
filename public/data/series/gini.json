@@ -2,7 +2,7 @@
  "id": "gini",
  "source": "worldbank",
  "code": "SI.POV.GINI",
- "fetchedAt": "2026-12-30T03:47:15.200Z",
+ "fetchedAt": "2026-12-30T18:27:31.590Z",
  "observations": [
   ["1987-01-01",56.2],
   ["1990-01-01",57.2],
