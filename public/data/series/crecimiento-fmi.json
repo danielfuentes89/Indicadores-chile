@@ -2,7 +2,7 @@
  "id": "crecimiento-fmi",
  "source": "imf",
  "code": "NGDP_RPCH",
- "fetchedAt": "2026-12-31T03:55:30.500Z",
+ "fetchedAt": "2026-12-31T18:45:34.485Z",
  "projectionFrom": "2027",
  "compare": {
   "WEOWORLD": [
