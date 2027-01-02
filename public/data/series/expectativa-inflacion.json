@@ -2,7 +2,7 @@
  "id": "expectativa-inflacion",
  "source": "bcch",
  "code": "F089.IPC.V12.14.M",
- "fetchedAt": "2027-01-02T03:43:46.749Z",
+ "fetchedAt": "2027-01-02T17:24:47.053Z",
  "observations": [
   ["2010-01-01",2.5],
   ["2010-02-01",2.6],

@@ -2,7 +2,7 @@
  "id": "voz-rendicion-cuentas",
  "source": "worldbank",
  "code": "GOV_WGI_VA.EST",
- "fetchedAt": "2027-01-02T03:43:52.006Z",
+ "fetchedAt": "2027-01-02T17:24:52.186Z",
  "observations": [
   ["1996-01-01",0.7900488],
   ["1998-01-01",0.6219529],
